@@ -14,4 +14,4 @@ Aquesta obra està subjecta a una llicència de <a rel="license" href="http://cr
 
 ---
 
-[#FpInfor](https://profesinformatica.github.io/FpInfor/) #ASIX #AsixMp01 #SmxM02Uf01 #SmxM02Uf02 #SmxM02Uf03 #Projectes #SCRUM
+[#FpInfor](https://profesinformatica.github.io/FpInfor/) #ASIX #AsixMp01 #AsixMp01Uf01 #AsixMp01Uf02 #AsixMp01Uf03
