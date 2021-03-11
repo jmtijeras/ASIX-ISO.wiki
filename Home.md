@@ -2,12 +2,12 @@ Welcome to the ASIX-ISO wiki!
 
 # MP01-. Implantació de Sistemes Operatius
 ## UF1 - Instal·lació, configuració i explotació del sistema informàtic 
-### UF1-NF1-. SISTEMES INFORMÀTICS I MÀQUINES VIRTUALS
-### UF1-NF2-. INTRODUCCIÓ ALS SISTEMES OPERATIUS
-### UF1-NF3-. ADMINISTRACIÓ DE SOFTWARE BASE
-## UF2 - GESTIÓ DE LA INFORMACIÓ I DE RECURSOS EN UNA XARXA
-### UF2 - NF1 - SISTEMES DE FITXERS
-### UF2 - NF2 - ADMINISTRACIÓ DE DOMINIS DE WINDOWS
-### UF2 - NF3 - ADMINISTRACIÓ DE L'ACCÉS AL DOMINI DE WINDOWS SERVER
-## UF3-. IMPLANTACIÓ DE PROGRAMARI ESPECÍFIC
-### UF3-NF1-. IMPLANTACIÓ DE PROGRAMARI ESPECÍFIC 
+### NF1-. Sistemes informàtics i màquines virtuals
+### NF2-. Introducció als Sistemes Operatius
+### NF3-. Administració de software base
+## UF2 - Gestió de la informació i de recursos en una xarxa
+### NF1-. Sistemes de fitxers
+### NF2-. ADMINISTRACIÓ DE DOMINIS DE WINDOWS
+### NF3-. ADMINISTRACIÓ DE L'ACCÉS AL DOMINI DE WINDOWS SERVER
+## UF3 - IMPLANTACIÓ DE PROGRAMARI ESPECÍFIC
+### NF1-. IMPLANTACIÓ DE PROGRAMARI ESPECÍFIC 
