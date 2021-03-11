@@ -7,10 +7,10 @@ Welcome to the ASIX-ISO wiki!
 * ### NF3-. Administració de software base
 ## UF2 - Gestió de la informació i de recursos en una xarxa (1r ASIX)
 * ### NF1-. Sistemes de fitxers
-* ### NF2-. ADMINISTRACIÓ DE DOMINIS DE WINDOWS
-* ### NF3-. ADMINISTRACIÓ DE L'ACCÉS AL DOMINI DE WINDOWS SERVER
-## UF3 - IMPLANTACIÓ DE PROGRAMARI ESPECÍFIC (1r ASIX)
-* ### NF1-. IMPLANTACIÓ DE PROGRAMARI ESPECÍFIC
+* ### NF2-. Administració de dominis de Windows
+* ### NF3-. Administració de l'accés al domini de Windows Server
+## UF3 - Implantació de programari específic (1r ASIX)
+* ### NF1-. Implantació de programari específic
 ## UF4 - Seguretat, rendiment i recursos (2n ASIX) 
 * ### NF1-. Assegurament de la informació
 * ### NF2 - Supervisió del rendiment del Sistema
