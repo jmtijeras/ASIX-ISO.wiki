@@ -1,7 +1,8 @@
-Basat en el [material didàctic de l'Institut Obert de Catalunya](https://ioc.xtec.cat/materials/FP/Materials/2201_SMX/SMX_2201_M02/web/html/).
+Basat en el [material didàctic de l'Institut Obert de Catalunya](https://ioc.xtec.cat/materials/FP/Materials/IC_S_INF/INF_IC_S_M01/web/html/index.html).
 * © Departament d'Ensenyament.
-* Coordinació: Anna Castelló Gistau
-* Redacció: Josep Esteve Estruch
+* Coordinació: Josep Lladonosa Capell
+* Redacció: José Luis Antúnez Reales, Roger Borrell Anglada, Josep Esteve Estruch, Juan José López Zamorano, Jordi Masfret Corrons, Joan Francesc Muñoz Pastor, Cristina Obiols Llopart, Carolina Palomares Grau, Josep Pons Carrió, Aitor Rigada Bofill i Oriol Torres Carrió.
+* Imatge de coberta: Eduard García Sacristán
 
 ---
 
@@ -13,4 +14,4 @@ Aquesta obra està subjecta a una llicència de <a rel="license" href="http://cr
 
 ---
 
-[#FpInfor](https://profesinformatica.github.io/FpInfor/) #Smx #SmxM02 #SmxM02Uf01 #SmxM02Uf02 #SmxM02Uf03 #Projectes #SCRUM
+[#FpInfor](https://profesinformatica.github.io/FpInfor/) #ASIX #AsixMp01 #SmxM02Uf01 #SmxM02Uf02 #SmxM02Uf03 #Projectes #SCRUM
