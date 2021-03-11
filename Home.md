@@ -1,7 +1,7 @@
 Welcome to the ASIX-ISO wiki!
 
 # MP01-. Implantació de Sistemes Operatius
-## UF1 - INSTAL·LACIÓ, CONFIGURACIÓ I EXPLOTACIÓ DEL SISTEMA INFORMÀTIC
+## UF1 - Instal·lació, configuració i explotació del sistema informàtic 
 ### UF1-NF1-. SISTEMES INFORMÀTICS I MÀQUINES VIRTUALS
 ### UF1-NF2-. INTRODUCCIÓ ALS SISTEMES OPERATIUS
 ### UF1-NF3-. ADMINISTRACIÓ DE SOFTWARE BASE
