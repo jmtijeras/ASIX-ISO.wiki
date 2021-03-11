@@ -14,4 +14,4 @@ Aquesta obra està subjecta a una llicència de <a rel="license" href="http://cr
 
 ---
 
-[#FpInfor](https://profesinformatica.github.io/FpInfor/) #ASIX #AsixMp01 #AsixMp01Uf01 #AsixMp01Uf02 #AsixMp01Uf03
+[#FpInfor](https://profesinformatica.github.io/FpInfor/) #ASIX #AsixMp01 #AsixMp01Uf01 #AsixMp01Uf1 #AsixMp01Uf02 #AsixMp01Uf2 #AsixMp01Uf03 #AsixMp01Uf3 #AsixMp01Uf04 #AsixMp01Uf4 
