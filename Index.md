@@ -13,5 +13,5 @@ Welcome to the ASIX-ISO wiki!
 * ### NF1-. Implantació de programari específic
 ## UF4 - Seguretat, rendiment i recursos (2n ASIX) 
 * ### NF1-. Assegurament de la informació
-* ### NF2 - Supervisió del rendiment del Sistema
-* ### NF3 - Directives de seguretat i auditories
+* ### NF2-. Supervisió del rendiment del Sistema
+* ### NF3-. Directives de seguretat i auditories
