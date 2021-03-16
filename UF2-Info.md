@@ -1,10 +1,10 @@
 # UF2 - Gestió de la informació i de recursos en una xarxa (1r ASIX)
 ## RA1 Assegura la informació del sistema
 ### Criteris d’avaluació:
-Compara diversos sistemes de fitxers i analitzat les seves diferències i avantatges d'implementació. 
-Descriu l'estructura de directoris del sistema operatiu. 
-Identifica els directoris contenidors dels fitxers de configuració del sistema (binaris, ordres i llibreries). 
-Utilitza eines d'administració de discs per a crear particions, unitats lògiques, volums simples i volums distribuïts.
+* 1.1. Compara diversos sistemes de fitxers i analitzat les seves diferències i avantatges d'implementació. 
+* 1.2. Descriu l'estructura de directoris del sistema operatiu. 
+* 1.3. Identifica els directoris contenidors dels fitxers de configuració del sistema (binaris, ordres i llibreries). 
+* 1.4. Utilitza eines d'administració de discs per a crear particions, unitats lògiques, volums simples i volums distribuïts.
 
 ### Continguts:
 Sistemes d'arxius. 
