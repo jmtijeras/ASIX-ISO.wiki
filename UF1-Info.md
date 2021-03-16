@@ -1,7 +1,7 @@
 # UF1 - Instal·lació, configuració i explotació del sistema informàtic (1r ASIX)
 ## RA1 Instal·la sistemes operatius, analitzant les seves característiques i  interpretant la documentació tècnica.
 ### Criteris d’avaluació:
-1.1. Identifica els elements funcionals d'un sistema informàtic i els seus mecanismes d’interconnexió.
+> 1.1. Identifica els elements funcionals d'un sistema informàtic i els seus mecanismes d’interconnexió.
 1.2. Identifica les característiques, funcions i arquitectura d'un sistema operatiu.
 1.3. Compara diferents sistemes operatius, les seves versions i llicències d'ús, en funció dels seus requisits, característiques i camps d'aplicació.
 1.4. Realitza instal·lacions de diferents sistemes operatius. 
