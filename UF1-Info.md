@@ -29,14 +29,14 @@
 
 ## RA2 Configura el programari de base, atenent a les necessitats d'explotació del sistema informàtic.
 ### Criteris d’avaluació:
-Planifica, crea i configura comptes d'usuari, grups, perfils i polítiques de contrasenyes locals. 
-Assegura l'accés al sistema mitjançant l'ús de directives de compte i directives de contrasenyes. 
-Actua sobre els serveis i processos en funció de les necessitats del sistema. 
-Instal·la, configura i verifica protocols de xarxa. 
-Analitza i configura els diferents mètodes de resolució de noms.
-Optimitza l'ús dels sistemes operatius per a sistemes portàtils. 
-Utilitza màquines virtuals per a realitzar tasques de configuració de sistemes operatius i analitzar els seus resultats. 
-Documenta les tasques de configuració del programari de base.
+* 2.1. Planifica, crea i configura comptes d'usuari, grups, perfils i polítiques de contrasenyes locals. 
+* 2.2. Assegura l'accés al sistema mitjançant l'ús de directives de compte i directives de contrasenyes. 
+* 2.3. Actua sobre els serveis i processos en funció de les necessitats del sistema. 
+* 2.4. Instal·la, configura i verifica protocols de xarxa. 
+* 2.5. Analitza i configura els diferents mètodes de resolució de noms.
+* 2.6. Optimitza l'ús dels sistemes operatius per a sistemes portàtils. 
+* 2.7. Utilitza màquines virtuals per a realitzar tasques de configuració de sistemes operatius i analitzar els seus resultats. 
+* 2.8. Documenta les tasques de configuració del programari de base.
 ### Continguts:
 
 Administració d'usuaris i grups locals.
