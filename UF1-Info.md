@@ -11,21 +11,21 @@
 * 1.8. Elabora documentació de suport relativa a les instal·lacions efectuades i les incidències detectades.
 
 ### Continguts:
-Estructura i components d'un sistema  informàtic. Perifèrics i adaptadors per a la connexió de dispositius. Tipus de xarxes, cablatge i connectors.
-Mapa físic i lògic d’una xarxa.
-Arquitectura d'un sistema operatiu.
-Funcions d'un sistema operatiu.
-Tipus de sistemes operatius.
-Tipus d'aplicacions.
-Llicències i tipus de llicències.
-Gestors d'arrencada.
-Consideracions prèvies a la instal·lació de sistemes operatius lliures i propietaris. 
-Instal·lació de sistemes operatius. Requisits, versions i llicències. 
-Instal·lació / desinstal·lació d'aplicacions. Requisits, versions i llicències.
-Actualització de sistemes operatius i aplicacions.
-Fitxers d'inici de sistemes operatius.
-Registre del sistema.
-Actualització i manteniment de controladors de dispositius.
+* 1.1. Estructura i components d'un sistema  informàtic. Perifèrics i adaptadors per a la connexió de dispositius. Tipus de xarxes, cablatge i connectors.
+* 1.2. Mapa físic i lògic d’una xarxa.
+* 1.3. Arquitectura d'un sistema operatiu.
+* 1.4. Funcions d'un sistema operatiu.
+* 1.5. Tipus de sistemes operatius.
+* 1.6. Tipus d'aplicacions.
+* 1.7. Llicències i tipus de llicències.
+* 1.8. Gestors d'arrencada.
+* 1.9. Consideracions prèvies a la instal·lació de sistemes operatius lliures i propietaris. 
+* 1.10. Instal·lació de sistemes operatius. Requisits, versions i llicències. 
+* 1.11. Instal·lació / desinstal·lació d'aplicacions. Requisits, versions i llicències.
+* 1.12. Actualització de sistemes operatius i aplicacions.
+* 1.13. Fitxers d'inici de sistemes operatius.
+* 1.14. Registre del sistema.
+* 1.15. Actualització i manteniment de controladors de dispositius.
 
 ## RA2 Configura el programari de base, atenent a les necessitats d'explotació del sistema informàtic.
 ### Criteris d’avaluació:
