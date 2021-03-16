@@ -1,0 +1,59 @@
+## RA1 Assegura la informació del sistema
+### Criteris d’avaluació:
+Compara diversos sistemes de fitxers i analitzat les seves diferències i avantatges d'implementació. 
+Descriu l'estructura de directoris del sistema operatiu. 
+Identifica els directoris contenidors dels fitxers de configuració del sistema (binaris, ordres i llibreries). 
+Utilitza eines d'administració de discs per a crear particions, unitats lògiques, volums simples i volums distribuïts.
+
+### Continguts:
+Sistemes d'arxius. 
+Gestió de sistemes de fitxers mitjançant comandaments i entorns gràfics. 
+Gestió d'enllaços. 
+Estructura de directoris de sistemes operatius lliures i propietaris. 
+Cerca d'informació del sistema mitjançant comandes i eines gràfiques. 
+Identificació del programari instal·lat mitjançant comandes i eines gràfiques. 
+Gestió de la informació del sistema. Rendiment. Estadístiques. 
+Muntatge i desmuntatge de dispositius en sistemes operatius. 
+Automatització. 
+Eines d'administració de discos. Particions i volums. Desfragmentació i revisió. 
+
+## RA2 Centralitza la informació en servidors administrant estructures de dominis. i analitzant els seus avantatges.
+### Criteris d’avaluació:
+Implementa dominis. 
+Administra comptes d'usuari i comptes d'equip. 
+Centralitza la informació personal dels usuaris del domini mitjançant l'ús de perfils mòbils i carpetes personals. 
+Crea i administra grups de seguretat. 
+Crea plantilles que facilitin l'administració d'usuaris amb característiques similars. 
+Organitza els objectes del domini per facilitar la seva administració. 
+Utilitza màquines virtuals per administrar dominis i verificar el seu funcionament. 
+Documenta l'estructura del domini i les tasques realitzades.
+
+### Continguts:
+Estructura client-servidor. 
+Protocol LDAP.
+Concepte de domini. Subdominis. Requisits necessaris per muntar un domini. 
+Administració de comptes. Comptes predeterminades. 
+Contrasenyes. Bloquejos de compte. 
+Comptes d'usuaris i grups. 
+Perfils mòbils i obligatoris. 
+Carpetes personals. 
+Plantilles d'usuari. Variables d'entorn. 
+Administració de grups. Tipus. Estratègies de anidament. Grups predeterminats. 
+
+## RA3 Administra l'accés a dominis analitzant i respectant requeriments de seguretat.
+### Criteris d’avaluació:
+Incorpora equips al domini. 
+Preveu bloquejos d'accessos no autoritzats al domini. 
+Administra l'accés a recursos locals i recursos de xarxa. 
+Implementa i verifica directives de grup. 
+Assigna directives de grup. 
+Documenta les tasques i les incidències.
+
+### Continguts:
+Equips del domini.
+Permisos i drets.
+Administració de l'accés a recursos. SAMBA. NFS.
+Permisos de xarxa. Permisos locals. Herència. Permisos efectius. 
+Delegació de permisos.
+Llistes de control d'accés.
+Directives de grup. Drets d'usuaris. Directives de seguretat. Objectes de directiva. Àmbit de les directives. Plantilles.
