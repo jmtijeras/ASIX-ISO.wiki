@@ -1,4 +1,3 @@
-Welcome to the ASIX-ISO wiki!
 
 # MP01-. Implantació de Sistemes Operatius
 ## [UF1 - Instal·lació, configuració i explotació del sistema informàtic (1r ASIX) ](https://github.com/jmtijeras/ASIX-ISO/wiki/UF1-Info)
