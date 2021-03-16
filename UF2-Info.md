@@ -1,3 +1,4 @@
+# UF2 - Gestió de la informació i de recursos en una xarxa (1r ASIX)
 ## RA1 Assegura la informació del sistema
 ### Criteris d’avaluació:
 Compara diversos sistemes de fitxers i analitzat les seves diferències i avantatges d'implementació. 
