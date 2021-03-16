@@ -39,12 +39,12 @@
 * 2.8. Documenta les tasques de configuració del programari de base.
 ### Continguts:
 
-Administració d'usuaris i grups locals.
-Usuaris i grups predeterminats.
-Seguretat de comptes d'usuari. 
-Seguretat de contrasenyes.
-Administració de perfils locals d'usuari.
-Configuració del protocol TCP / IP en un client de xarxa. Direccions IP Màscares de subxarxa.
-Configuració de la resolució de noms.
-Fitxers de configuració de xarxa.
-Optimització de sistemes per a ordinadors portàtils. Arxius de xarxa sense connexió.
+* 2.1. Administració d'usuaris i grups locals.
+* 2.2. Usuaris i grups predeterminats.
+* 2.3. Seguretat de comptes d'usuari. 
+* 2.4. Seguretat de contrasenyes.
+* 2.5. Administració de perfils locals d'usuari.
+* 2.6. Configuració del protocol TCP / IP en un client de xarxa. Direccions IP Màscares de subxarxa.
+* 2.7. Configuració de la resolució de noms.
+* 2.8. Fitxers de configuració de xarxa.
+* 2.9. Optimització de sistemes per a ordinadors portàtils. Arxius de xarxa sense connexió.
