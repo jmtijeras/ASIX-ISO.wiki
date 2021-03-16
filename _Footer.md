@@ -2,7 +2,6 @@ Basat en el [material didàctic de l'Institut Obert de Catalunya](https://ioc.xt
 * **© Departament d'Ensenyament**.
 * **Coordinació:** Josep Lladonosa Capell
 * **Redacció:** José Luis Antúnez Reales, Roger Borrell Anglada, Josep Esteve Estruch, Juan José López Zamorano, Jordi Masfret Corrons, Joan Francesc Muñoz Pastor, Cristina Obiols Llopart, Carolina Palomares Grau, Josep Pons Carrió, Aitor Rigada Bofill i Oriol Torres Carrió.
-* **Imatge de coberta:** Eduard García Sacristán
 
 ---
 
