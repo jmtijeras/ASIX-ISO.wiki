@@ -30,16 +30,16 @@
 * 2.8. Documenta l'estructura del domini i les tasques realitzades.
 
 ### Continguts:
-Estructura client-servidor. 
-Protocol LDAP.
-Concepte de domini. Subdominis. Requisits necessaris per muntar un domini. 
-Administració de comptes. Comptes predeterminades. 
-Contrasenyes. Bloquejos de compte. 
-Comptes d'usuaris i grups. 
-Perfils mòbils i obligatoris. 
-Carpetes personals. 
-Plantilles d'usuari. Variables d'entorn. 
-Administració de grups. Tipus. Estratègies de anidament. Grups predeterminats. 
+* 2.1. Estructura client-servidor. 
+* 2.2. Protocol LDAP.
+* 2.3. Concepte de domini. Subdominis. Requisits necessaris per muntar un domini. 
+* 2.4. Administració de comptes. Comptes predeterminades. 
+* 2.5. Contrasenyes. Bloquejos de compte. 
+* 2.6. Comptes d'usuaris i grups. 
+* 2.7. Perfils mòbils i obligatoris. 
+* 2.8. Carpetes personals. 
+* 2.9. Plantilles d'usuari. Variables d'entorn. 
+* 2.10. Administració de grups. Tipus. Estratègies de anidament. Grups predeterminats. 
 
 ## RA3 Administra l'accés a dominis analitzant i respectant requeriments de seguretat.
 ### Criteris d’avaluació:
