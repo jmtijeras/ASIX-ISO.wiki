@@ -43,18 +43,18 @@
 
 ## RA3 Administra l'accés a dominis analitzant i respectant requeriments de seguretat.
 ### Criteris d’avaluació:
-Incorpora equips al domini. 
-Preveu bloquejos d'accessos no autoritzats al domini. 
-Administra l'accés a recursos locals i recursos de xarxa. 
-Implementa i verifica directives de grup. 
-Assigna directives de grup. 
-Documenta les tasques i les incidències.
+* 3.1. Incorpora equips al domini. 
+* 3.2. Preveu bloquejos d'accessos no autoritzats al domini. 
+* 3.3. Administra l'accés a recursos locals i recursos de xarxa. 
+* 3.4. Implementa i verifica directives de grup. 
+* 3.5. Assigna directives de grup. 
+* 3.6. Documenta les tasques i les incidències.
 
 ### Continguts:
-Equips del domini.
-Permisos i drets.
-Administració de l'accés a recursos. SAMBA. NFS.
-Permisos de xarxa. Permisos locals. Herència. Permisos efectius. 
-Delegació de permisos.
-Llistes de control d'accés.
-Directives de grup. Drets d'usuaris. Directives de seguretat. Objectes de directiva. Àmbit de les directives. Plantilles.
+* 3.1. Equips del domini.
+* 3.2. Permisos i drets.
+* 3.3. Administració de l'accés a recursos. SAMBA. NFS.
+* 3.4. Permisos de xarxa. Permisos locals. Herència. Permisos efectius. 
+* 3.5. Delegació de permisos.
+* 3.6. Llistes de control d'accés.
+* 3.7. Directives de grup. Drets d'usuaris. Directives de seguretat. Objectes de directiva. Àmbit de les directives. Plantilles.
