@@ -20,14 +20,14 @@
 
 ## RA2 Centralitza la informació en servidors administrant estructures de dominis. i analitzant els seus avantatges.
 ### Criteris d’avaluació:
-Implementa dominis. 
-Administra comptes d'usuari i comptes d'equip. 
-Centralitza la informació personal dels usuaris del domini mitjançant l'ús de perfils mòbils i carpetes personals. 
-Crea i administra grups de seguretat. 
-Crea plantilles que facilitin l'administració d'usuaris amb característiques similars. 
-Organitza els objectes del domini per facilitar la seva administració. 
-Utilitza màquines virtuals per administrar dominis i verificar el seu funcionament. 
-Documenta l'estructura del domini i les tasques realitzades.
+* 2.1. Implementa dominis. 
+* 2.2. Administra comptes d'usuari i comptes d'equip. 
+* 2.3. Centralitza la informació personal dels usuaris del domini mitjançant l'ús de perfils mòbils i carpetes personals. 
+* 2.4. Crea i administra grups de seguretat. 
+* 2.5. Crea plantilles que facilitin l'administració d'usuaris amb característiques similars. 
+* 2.6. Organitza els objectes del domini per facilitar la seva administració. 
+* 2.7. Utilitza màquines virtuals per administrar dominis i verificar el seu funcionament. 
+* 2.8. Documenta l'estructura del domini i les tasques realitzades.
 
 ### Continguts:
 Estructura client-servidor. 
