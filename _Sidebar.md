@@ -7,3 +7,4 @@
 ### NF1-. Sistemes de fitxers
 ### NF2-. Administració de dominis de Windows
 ### NF3-. Administració de l'accés al domini de Windows Server
+### NF1-. Implantació de programari específic
