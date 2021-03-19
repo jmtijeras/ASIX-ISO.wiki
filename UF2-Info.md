@@ -7,16 +7,16 @@
 * 1.4. Utilitza eines d'administració de discs per a crear particions, unitats lògiques, volums simples i volums distribuïts.
 
 ### Continguts:
-Sistemes d'arxius. 
-Gestió de sistemes de fitxers mitjançant comandaments i entorns gràfics. 
-Gestió d'enllaços. 
-Estructura de directoris de sistemes operatius lliures i propietaris. 
-Cerca d'informació del sistema mitjançant comandes i eines gràfiques. 
-Identificació del programari instal·lat mitjançant comandes i eines gràfiques. 
-Gestió de la informació del sistema. Rendiment. Estadístiques. 
-Muntatge i desmuntatge de dispositius en sistemes operatius. 
-Automatització. 
-Eines d'administració de discos. Particions i volums. Desfragmentació i revisió. 
+* 1.1. Sistemes d'arxius. 
+* 1.2. Gestió de sistemes de fitxers mitjançant comandaments i entorns gràfics. 
+* 1.3. Gestió d'enllaços. 
+* 1.4. Estructura de directoris de sistemes operatius lliures i propietaris. 
+* 1.5. Cerca d'informació del sistema mitjançant comandes i eines gràfiques. 
+* 1.6. Identificació del programari instal·lat mitjançant comandes i eines gràfiques. 
+* 1.7. Gestió de la informació del sistema. Rendiment. Estadístiques. 
+* 1.8. Muntatge i desmuntatge de dispositius en sistemes operatius. 
+* 1.9. Automatització. 
+* 1.10. Eines d'administració de discos. Particions i volums. Desfragmentació i revisió. 
 
 ## RA2 Centralitza la informació en servidors administrant estructures de dominis. i analitzant els seus avantatges.
 ### Criteris d’avaluació:
