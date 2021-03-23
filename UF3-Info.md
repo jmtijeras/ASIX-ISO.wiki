@@ -16,5 +16,5 @@
 * 1.5.	Implementació de fitxers de respostes.
 * 1.6.	Servidors d'actualitzacions automàtiques.
 * 1.7.	Parts d'incidències.
-1.8.	Protocols d'actuació.
-1.9.	Administració remota.
+* 1.8.	Protocols d'actuació.
+* 1.9.	Administració remota.
