@@ -2,7 +2,7 @@
 ## RA1 Implanta programari específic amb estructura client / servidor donant resposta als requisits funcionals.
 ### Criteris d’avaluació:
 * 1.1.	Instal·la software específic segons la documentació tècnica. Eines ofimàtiques, d’Internet i utilitats de propòsit general.
-*1.2.	Realitza instal·lacions desateses. 
+* 1.2.	Realitza instal·lacions desateses. 
 * 1.3.	Configura i utilitza un servidor d'actualitzacions. 
 * 1.4.	Segueix els protocols d'actuació per resoldre incidències documentant les tasques realitzades. 
 * 1.5.	Planifica protocols d'actuació per resoldre incidències.
