@@ -1,14 +1,5 @@
 NF1-. Sistemes informàtics i màquines virtuals
 
----
-title: UD01 - Introducción a los Sistemas Operativos
-author: Angel Berlanas Vicente
-header-includes: |
-lang: es-ES
-keywords: [ASIR, ISO, Arquitectura de un Sistema Informático, licencias]
----
-
-
 \newpage
 
 # Arquitectura de un Sistema Informático
