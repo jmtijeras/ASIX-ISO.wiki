@@ -1,6 +1,5 @@
 NF1-. Sistemes informàtics i màquines virtuals
 
-\newpage
 
 # Arquitectura de un Sistema Informático
 
